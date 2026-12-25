@@ -1,0 +1,13 @@
+[client]
+showSidebarNavigation = false
+
+[server]
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#e2e8f0"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#080b12"
+textColor = "#f8fafc"
+font = "sans serif"

@@ -1,0 +1,28 @@
+# Local datasets & deployment scratch folders
+dataset/
+appdeploy_web/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets & environment variables
+.env
+.streamlit/secrets.toml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Explicitly keep model & static media tracked
+!model/galaxy_classifier.keras
+!model/galaxy_classifier.tflite
+!model/class_names.json
+!models/galaxy_model.keras
+!static/*.mp4
